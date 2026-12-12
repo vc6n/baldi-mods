@@ -1,0 +1,12 @@
+{
+"companyName": "mystman12",
+"productName": "Baldi's Basics in Education and Learning",
+"dataUrl": "baldi1221.data.unityweb",
+"wasmCodeUrl": "baldi1221.wasm.code.unityweb",
+"wasmFrameworkUrl": "baldi1221.wasm.framework.unityweb",
+"TOTAL_MEMORY": 268435456,
+"graphicsAPI": ["WebGL 2.0", "WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"splashScreenStyle": "Dark",
+"backgroundColor": "#000000"
+}
